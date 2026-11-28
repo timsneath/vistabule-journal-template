@@ -8,6 +8,10 @@ updates:
       # One PR for all minor/patch bumps; majors (e.g. Astro) still get their own.
       minor-and-patch:
         update-types: [minor, patch]
+      # One PR for all security fixes.
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
     ignore:
       # @astrojs/check doesn't accept TypeScript 7 yet.
       - dependency-name: typescript
